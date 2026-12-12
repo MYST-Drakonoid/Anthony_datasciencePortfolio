@@ -1,57 +1,120 @@
 ---
 layout: cv
-title: Anthony Petersons CV
+title: Anthony Peterson's CV
 ---
+
 # Anthony Peterson
-Computer technologist, data scientist and coder.
+Computer Technologist | Systems Administrator | Data Scientist
 
 <div id="webaddress">
-<a href="anthony@peterson.com">anthony@peterson.com</a> 
-<!-- you dont get my actual email -->
-| <a href="www.linkedin.com/in/anthony-peterson-a999a1211">My LinkedIn page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
+<a href="mailto:anthony@peterson.com">anthony@peterson.com</a>
+| <a href="https://www.linkedin.com/in/anthony-peterson-a999a1211">LinkedIn</a>
+<!-- | <a href="YOUR_PDF_URL">Download PDF</a> -->
 </div>
 
+## About Me
 
-## Currently
+I am a computer technologist with interests in enterprise systems,
+virtualization, cloud computing, data science, and software development.
+I enjoy solving complex technical problems and applying analytical
+thinking to real-world challenges.
 
-crafting the mine and engineering the space.
+Outside of my professional work, I enjoy crafting the mine
+and engineering the space.
 
-### Specialized in
+### Specializations
 
-virtualization, cloud computing, data science, system administration, and the scientific method.
+- Virtualization and enterprise infrastructure
+- Cloud computing
+- Systems administration
+- Cybersecurity
+- Data science and statistical analysis
+- Software development
+- Networking and database management
 
+### Research Interests
 
-### Research interests
-
-general coding, data science, and computer science. I am also interested in the scientific method and how it can be applied to computer science and data science.
-
+I am interested in computer science, data science, software
+development, and the application of the scientific method to
+technology. I particularly enjoy exploring how experimentation,
+automation, and data-driven decision-making can improve complex
+systems.
 
 ## Education
 
-`2021-now`
-Brigham Young University 
+`2021 – Present`
+**Brigham Young University–Idaho**
 
+Bachelor of Science in Applied Technology
 
+Expected graduation: Spring 2027
 
 ## Certifications
 
-COMPTIA Security+ certification, 2025
+`2026`
+Data Science
 
-System Administration and Networking, 2024
+`2025`
+CompTIA Security+
 
-web and computer programming, 2025
+`2025`
+Web and Computer Programming
 
-data science, 2026
+`2024`
+Systems Administration and Networking
 
+## Professional Experience
 
-## Occupation
+`2027 – Anticipated`
+**Level III Systems Administrator**
 
-2026 It Technician, AESD
+Global Cyber Center (GCC)
 
-2027 system administrator lvl 3 GCC
+`2026 – Present`
+**Enterprise IT Technician**
 
+Army Enterprise Service Desk (AESD)
 
-<!-- ### Footer
+## Technical Skills
 
-Last updated: 12/12/2026-->
+### Systems and Infrastructure
+
+- VMware ESXi and Hyper-V
+- Windows Server and Linux
+- Active Directory and Microsoft Entra ID
+- Microsoft Azure and Intune
+- Enterprise networking
+- Identity and access management
+
+### Programming Languages
+
+- Python
+- R
+- C++
+- C#
+- Java
+- JavaScript
+- PowerShell
+- Lua
+- SQL
+
+### Web and Database Technologies
+
+- HTML and CSS
+- Database administration
+- REST APIs
+- MySQL
+
+### Cybersecurity
+
+- DISA STIGs
+- Risk Management Framework (RMF)
+- Role-Based Access Control (RBAC)
+- Security compliance
+- Incident troubleshooting
+
+<!--
+### Footer
+
+Last updated: December 12, 2026
+-->
